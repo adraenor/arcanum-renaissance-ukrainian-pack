@@ -1,0 +1,31 @@
+%s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s: призначити швидку комірку. %s: використати або передати. L3: забрати все або завершити хід. R3: наступна ціль. Мапа: лівий стік. %s / %s / Start: пропустити відео.
+ARCANUM_UI_LANGUAGE controls the language.	Мову задано змінною ARCANUM_UI_LANGUAGE.
+Cancelling language change…	Скасування зміни мови…
+Changes unavailable	Зміни недоступні
+Click Player below the guard’s portrait to control your hero again.	Щоб знову керувати героєм, натисніть «Персонаж» під портретом вартового.
+Click near the fireplace to move the guard there.	Клацніть біля каміна, щоб вартовий підійшов до нього.
+Close the panel [B] to return to your character.	Закрийте панель [B], щоб повернутися до свого персонажа.
+Close the panel [B]. Press Start and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game [B].	Закрийте панель [B]. Натисніть Start і відкрийте налаштування. У розділі «Графіка» виберіть режим камери «Вільна» або «За персонажем» і поверніться до гри [B].
+Close the panel to return to your character.	Закрийте панель, щоб повернутися до свого персонажа.
+Confirm / Back	Підтвердити / Назад
+Download & select	Завантажити й вибрати
+Downloading language…	Завантаження мовного пакета…
+Environment override	Задано змінною середовища
+Game language	Мова гри
+Generate (about 8 GB)	Створити (близько 8 ГБ)
+Generate HD maps?	Створити HD-мапи?
+Language change cancelled	Зміну мови скасовано
+Language change failed	Не вдалося змінити мову
+Language selected	Мову вибрано
+List changed. Please select again.	Список змінився. Виберіть ще раз.
+Manage languages…	Керування мовами…
+Move the guard towards the fireplace with the left stick.	Лівим стіком підведіть вартового до каміна.
+Press Escape and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game.	Натисніть Esc і відкрийте налаштування. У розділі «Графіка» виберіть режим камери «Вільна» або «За персонажем» і поверніться до гри.
+S	Пд
+Saved language unavailable	Збережена мова недоступна
+Select Player [A] below the guard’s portrait to control your hero again.	Виберіть «Персонаж» [A] під портретом вартового, щоб знову керувати героєм.
+Unavailable	Недоступно
+Up/down: row · Left/right: adjust · LB/RB: tabs	Вгору/вниз: рядок · Ліворуч/праворуч: змінити · LB/RB: вкладки
+W	Зх
+en	uk
+fallback	резервна

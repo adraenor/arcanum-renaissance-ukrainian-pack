@@ -1,4 +1,4 @@
-%s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s: призначити швидку комірку. %s: використати або передати. L3: забрати все або завершити хід. R3: наступна ціль. Мапа: лівий стік. %s / %s / Start: пропустити відео.
+%s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s: призначити швидку комірку. %s: використати або передати. L3: забрати всю здобич або завершити хід. R3: наступна ціль. Мапа: лівий стік. %s / %s / Start: пропустити ролик.
 ARCANUM_UI_LANGUAGE controls the language.	Мову задано змінною ARCANUM_UI_LANGUAGE.
 Cancelling language change…	Скасування зміни мови…
 Changes unavailable	Зміни недоступні

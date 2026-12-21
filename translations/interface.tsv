@@ -1,4 +1,14 @@
 %s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s: призначити швидку комірку. %s: використати або передати. L3: забрати всю здобич або завершити хід. R3: наступна ціль. Мапа: лівий стік. %s / %s / Start: пропустити ролик.
+%s: quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: left stick. %s / %s / Start: skip a movie.	%s: швидка комірка. %s: використати або передати. L3: забрати все, завершити хід або змінити персонажа. R3: наступна ціль. Інвентар: LT/RT — фільтр. Мапа: лівий стік. %s / %s / Start: пропустити ролик.
+Assign quick slot · LB/RB: member · LT/RT: filter	Швидка комірка · LB/RB: персонаж · LT/RT: фільтр
+Assign quick slot · LB/RB: scroll · LT/RT: filter	Швидка комірка · LB/RB: гортання · LT/RT: фільтр
+Assign quick slot · LT/RT: filter	Швидка комірка · LT/RT: фільтр
+Click to control	Натисніть для керування
+Click your hero’s portrait at the top left to take control again.	Натисніть на портрет героя у верхньому лівому куті, щоб знову керувати ним.
+Controlled	Під керуванням
+LB: quick slots · RB: menus · LT / RT: zoom · L3: switch member · Start: pause	LB: комірки · RB: меню · LT / RT: масштаб · L3: персонаж · Start: пауза
+Press L3 to switch back to your hero.	Натисніть L3, щоб знову керувати героєм.
+Press L3 to switch to the guard, then move him towards the fireplace with the left stick.	Натисніть L3, щоб перемкнутися на вартового, і підведіть його до каміна лівим стіком.
 ARCANUM_UI_LANGUAGE controls the language.	Мову задано змінною ARCANUM_UI_LANGUAGE.
 Cancelling language change…	Скасування зміни мови…
 Changes unavailable	Зміни недоступні

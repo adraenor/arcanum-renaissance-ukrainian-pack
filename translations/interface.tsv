@@ -51,3 +51,50 @@ Enter a valid email address or leave it blank.	Введіть дійсну ад�
 Clicking Send emails your message and launcher version to the Arcanum Renaissance developer through Amazon Web Services. If you enter an email address, the developer can reply to it. Your message and any address you provide are kept only in the developer’s mailbox.	Коли ви натискаєте «Надіслати», розробник Arcanum Renaissance отримує ваше повідомлення та версію програми запуску через Amazon Web Services. Якщо ви вкажете електронну адресу, розробник зможе вам відповісти. Повідомлення та вказана адреса зберігаються лише в поштовій скриньці розробника.
 Keep personal information out of the message. No logs, saves or computer identifiers are attached. The connection requires your IP address, but the feedback service does not record it in application logs.	Не вказуйте особисті дані в повідомленні. Журнали, збереження та ідентифікатори комп’ютера не додаються. Для з’єднання потрібна ваша IP-адреса, але служба зворотного зв’язку не записує її в журнали програми.
 Show / hide HUD	Показати / приховати інтерфейс
+AP	ОД
+Action in progress	Триває дія
+After approach	Після зближення
+Combat log	Журнал бою
+Could not display this image.	Не вдалося відобразити зображення.
+Could not open the file picker.	Не вдалося відкрити вікно вибору файлу.
+Could not prepare the portrait.	Не вдалося підготувати портрет.
+Critical failure chance	Імовірність критичної невдачі
+Critical failure severity	Тяжкість критичної невдачі
+Critical hit chance	Імовірність критичного удару
+Critical hit severity	Сила критичного удару
+Electrical resistance	Опір електриці
+End turn	Завершити хід
+Enemy turn	Хід супротивника
+Experience gain	Отримуваний досвід
+Fatigue	Втома
+Fire resistance	Опір вогню
+General reaction	Загальна реакція
+Import failed. Check that the data/portrait folder is writable.	Не вдалося імпортувати портрет. Перевірте права на запис до теки data/portrait.
+Magic resistance	Опір магії
+Maintained spells	Підтримувані закляття
+Maximum fatigue	Максимум очок втоми
+Maximum health	Максимум здоров’я
+Move	Переміщення
+Move down	Рух униз
+Move left	Рух ліворуч
+Move right	Рух праворуч
+Move up	Рух угору
+Negative reactions	Негативні реакції
+No path / blocked	Шлях заблоковано
+Out of range	Поза досяжністю
+Physical resistance	Опір фізичній шкоді
+Poison resistance	Опір отруті
+Positive reactions	Позитивні реакції
+Round	Раунд
+The catalogue already contains 999 custom portraits.	У каталозі вже 999 користувацьких портретів.
+The catalogue changed or has gaps in its numbering. Check userport.mes and restart the game.	Каталог змінився або в нумерації є пропуски. Перевірте userport.mes і перезапустіть гру.
+Unreadable or oversized image. PNG, JPEG or BMP; up to 8,192 pixels per side, 24 megapixels and 64 MB.	Зображення не читається або завелике. Використовуйте PNG, JPEG або BMP до 8192 пікселів на кожній стороні, 24 Мп і 64 МБ.
+attribute not supported for a background	Цей параметр недоступний для передісторії.
+expected +, -, *, /, min or max	Очікується оператор +, -, *, /, min або max.
+invalid multiplier or divisor (0..10; divisor cannot be zero)	Множник або дільник має бути від 0 до 10. Ділити на нуль не можна.
+invalid number (-10000 to 10000)	Введіть число від -10000 до 10000.
+percentage must be between -99 and 1000	Введіть відсоток від -99 до 1000.
+text too long	Текст задовгий.
+too many effects	Забагато ефектів.
+unexpected text after number	Зайвий текст після числа.
+unknown attribute	Невідомий параметр.

@@ -100,6 +100,7 @@ unexpected text after number	Зайвий текст після числа.
 unknown attribute	Невідомий параметр.
 %s more space is needed.	Бракує %s.
 %s more space is needed. Clear a box or free some space.	Бракує %s. Зніміть позначку або звільніть місце.
+Free space could not be checked. Trying again…	Не вдалося перевірити вільне місце. Пробуємо знову…
 %s of %s	%s з %s
 %u MB	%u МБ
 %u.%u GB	%u,%u ГБ

@@ -8,6 +8,8 @@ import sys
 import tempfile
 from zipfile import ZipFile
 
+from proofread import apply_proofreading
+
 ROOT = Path(__file__).resolve().parent
 BASE_SHA256 = "a21c21c59aa5968e57f02cca4c3a1de1a2dabbd764ea46bd00f0fc5e18fc3296"
 
@@ -44,6 +46,8 @@ def main():
             target = pack / path.relative_to(overlay)
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(path.read_bytes())
+
+        apply_proofreading(pack, overlay / "proofread.json")
 
         subprocess.run([sys.executable, str(builder), str(pack), "--output", str(ROOT / "dist")],
                        check=True)

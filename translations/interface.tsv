@@ -98,4 +98,51 @@ text too long	Текст задовгий.
 too many effects	Забагато ефектів.
 unexpected text after number	Зайвий текст після числа.
 unknown attribute	Невідомий параметр.
+%s more space is needed.	Бракує %s.
+%s more space is needed. Clear a box or free some space.	Бракує %s. Зніміть позначку або звільніть місце.
+Free space could not be checked. Trying again…	Не вдалося перевірити вільне місце. Пробуємо знову…
+Movies cannot be installed safely on this type of drive.	На диск цього типу не можна безпечно встановити ролики.
+%s of %s	%s з %s
+%u MB	%u МБ
+%u.%u GB	%u,%u ГБ
+Cancel %d%%	Скасувати: %d%%
+Checking…	Перевірка…
+Created on this computer, 5 to 10 min	Створюються на цьому комп’ютері, 5–10 хв
+D-pad: choose, change size  ·  %s: select  ·  %s: play	Хрестовина: вибір і розмір  ·  %s: підтвердити  ·  %s: грати
+Delete %s	Видалити: %s
+Delete %s?	Видалити %s?
+Deleting…	Видалення…
+Download %s	Завантажити: %s
+Download and prepare	Завантажити й підготувати
+Download. %s suits this screen	Завантажуються. Для цього екрана підходить %s
+Download. Best for this screen: %s	Завантажити. Радимо: %s
+Downloading in the background	Завантажуються у фоні
+Free %s	Вільно: %s
+If you stop, the maps already made are kept.	Якщо зупинити, готові мапи збережуться.
+Improve graphics?	Покращити графіку?
+Improved graphics files	Файли покращеної графіки
+Improved movies are not available for download yet.	Покращені ролики поки не можна завантажити.
+Already installed	Уже встановлені
+Local maps	Локальні мапи
+Manage files…	Керування файлами…
+Movies	Ролики
+Movies %s	Ролики %s
+No connection	Немає з’єднання
+No connection. The downloaded part is kept.	Немає з’єднання. Завантажене збережено.
+Not enough disk space.	Бракує місця на диску.
+Not installed	Не встановлені
+Prepare %s	Підготувати: %s
+Prepare maps, add or delete movies.	Підготовка мап, завантаження й видалення роликів.
+Preparing improved graphics	Підготовка покращеної графіки
+Ready	Готово
+Refusing or changing the size deletes %s already received.	Відмова або інший розмір видалить уже завантажене: %s.
+Suits this screen	Підходить для цього екрана
+The files could not be deleted.	Не вдалося видалити файли.
+The downloaded file is damaged.	Завантажений файл пошкоджено.
+Total %s  ·  Free %s	Усього: %s  ·  Вільно: %s
+Try again	Повторити
+You can change this later in Options > Graphics.	Змінити можна пізніше: «Налаштування > Графіка».
+You can play now: movies keep downloading in the background, maps continue at the next start.	Можна грати: ролики довантажаться у фоні, створення мап відновиться під час наступного запуску.
+You can play now: movies keep downloading in the background.	Можна грати: ролики довантажаться у фоні.
+about %d min left	залишилося близько %d хв
 Edge scroll speed	Швидкість біля краю

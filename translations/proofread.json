@@ -1,0 +1,272 @@
+[
+  {
+    "key": "+2 to Mental Stats for 27 min.[Crafting]",
+    "before_sha256": "16f93a350afdc7ea0fdf0a63c1fc1f77b568d4ec6a6e3a38c552f159cb0680ba",
+    "after": "+2 до ментальних параметрів на 27 хв [Виготовлення]",
+    "after_sha256": "f19781a9639480a6a8313d16b13b135eb3cfe83590b3fca8898b5e125221f0dd"
+  },
+  {
+    "key": "3x3 fire curtain for 10 sec., damages everyone [Crafting]",
+    "before_sha256": "b63a84ea3e55a980605fbed43d0549588ee26952e8f6baa9ca466df306264ffe",
+    "after": "Вогняна завіса 3×3 на 10 с, ранить усіх [Виготовлення]",
+    "after_sha256": "84bbae53f22c97e27841335ddca54e9e62354b6c24aacbfe74981331b82bfe4e"
+  },
+  {
+    "key": "3x3 smoke veil for 10 sec. stops ranged attacks [Crafting]",
+    "before_sha256": "1d5980a5ce3adf60d0d5ff90df5fc9566accc94952b95cbf752003b621d0f42f",
+    "after": "Димова завіса 3×3 на 10 с, блокує дальні атаки [Виготовлення]",
+    "after_sha256": "abb315c0a4f14634d5a51a93fc57e5883b8011a1ba6e4cec998e43ff6dfb9cc0"
+  },
+  {
+    "key": "@i43@:1-12 @i44@:3-9 (5% Chance of Fear) @i46@:20 @i28@:10 MC:20",
+    "before_sha256": "d0c873d91f01b96aa8fc265361e3bb580281e75cb9852faa1691666bd51718aa",
+    "after": "@i43@:1-12 @i44@:3-9 (шанс налякати: 5%) @i46@:20 @i28@:10 Магічна складність:20",
+    "after_sha256": "9d8b319ef47e5b1357ca4c58061d65c9a2511ae6e20b44ff0ff68de455cdf368"
+  },
+  {
+    "key": "@i43@:1-12(+10) @i44@:1-9(+3) Mana:4 @i28@ (free/occupied off hand):10/12[Chop] MC:50",
+    "before_sha256": "7fc31de58b71a9e87b73f6cd97308aae55de93ecfb8f9fc60b0a6ee05eb22a08",
+    "after": "@i43@:1-12(+10) @i44@:1-9(+3) Мана:4 @i28@ (вільна/зайнята друга рука):10/12 [Рубає дерево без зношування] Магічна складність:50",
+    "after_sha256": "a21eef64b0e09bf8fead598644c51f133c12f6552d0d98582146b1f093efb943"
+  },
+  {
+    "key": "@i43@:1-12(+35) @i44@:1-10(+29) @i8@:(-3) ROH-@p77@ enemy @i28@ (free/occupied off hand):8/10 MC:70 [Chop]",
+    "before_sha256": "d0ab9cdb99c43cf884fa0925a5b1c776fc6a885352dee12cc3376e5a0cf6b8a2",
+    "after": "@i43@:1-12(+35) @i44@:1-10(+29) @i8@:(-3) Випадковий ефект при влучанні: @p77@ на ворога @i28@ (вільна/зайнята друга рука):8/10 Магічна складність:70 [Рубає дерево без зношування]",
+    "after_sha256": "b0f2ab2dd84e8613d4fb6e8437e5e94f70dde248f2b96cc1b3e8897edf708d7a"
+  },
+  {
+    "key": "@i43@:1-13(+15) @i44@:1-9(+6) CR:(+3) Mana:8 @i28@ (free/occupied off hand):11/13[Chop] MC:75",
+    "before_sha256": "4355f08d463e4c5102d9070b8a6d2486ab0118f52961aeb7b319fbcc73df57b8",
+    "after": "@i43@:1-13(+15) @i44@:1-9(+6) Шанс критичного влучання:(+3) Мана:8 @i28@ (вільна/зайнята друга рука):11/13 [Рубає дерево без зношування] Магічна складність:75",
+    "after_sha256": "8fe5352a34bbf01823dc4bb94666c20fb479d135476e1b17eb48819dc7e66956"
+  },
+  {
+    "key": "@i43@:1-15(+10) @i44@:2-9(+10) ROH-Self-@s1@:@s0@:@s2@:(+3/-4) @i28@:5 MC:75",
+    "before_sha256": "d2e6f1abbe9056682880ae8d6933a4b3b7bf1b0f418fe75e7462c0e98097daca",
+    "after": "@i43@:1-15(+10) @i44@:2-9(+10) Випадковий ефект при влучанні-на себе: @s1@:@s0@:@s2@:(+3/-4) @i28@:5 Магічна складність:75",
+    "after_sha256": "9a4649b457debbb70d29422bef854edc3c603dc9bcc2fd723a4084eaf8412a8b"
+  },
+  {
+    "key": "@i43@:1-4 @i49@:10-40 @i46@:15 Requires Charge TC:55[Crafting] @i28@:8",
+    "before_sha256": "cc45f5d9a34e002f96c7dc91302e02b61eab6b8ce3967daee9150282447622bd",
+    "after": "@i43@:1-4 @i49@:10-40 @i46@:15 Потребує заряду Технологічна складність:55 [Виготовлення] @i28@:8",
+    "after_sha256": "b6eaa813ac5d9549c147efa0565e09690a04d0cc137ad484310d7f71f4bf9fc4"
+  },
+  {
+    "key": "@i43@:1-5 @i44@:1-3 @s2@:@s6@:(-6) @i46@:15 ROH-@i44@:10-30 @i28@:10 MC:50",
+    "before_sha256": "d55d25856d5c467a98b7d6359a1b8514c1dd1dc17876764084a033274da01081",
+    "after": "@i43@:1-5 @i44@:1-3 @s2@:@s6@:(-6) @i46@:15 Випадковий ефект при влучанні: @i44@:10-30 @i28@:10 Магічна складність:50",
+    "after_sha256": "28dc2bedf032b688abff6e85b52ed563d40ce75aa0ffafc1251a46b803535fc7"
+  },
+  {
+    "key": "@i43@:1-5(+10) @s1@:(-4) Self-@i44@:5-10, ROH-@p48@ @i44@:1-2(+10) @i28@ (free/occupied off hand):11/13 MC:80",
+    "before_sha256": "79027e2912c92162441d5a8cc99d4a53877bc2527a8e8030ca890970f2ac110f",
+    "after": "@i43@:1-5(+10) @s1@:(-4) на себе: @i44@:5-10, Випадковий ефект при влучанні: @p48@ @i44@:1-2(+10) @i28@ (вільна/зайнята друга рука):11/13 Магічна складність:80",
+    "after_sha256": "65dfd71ce28d19f713f43f85354088ea1ac9c26ef446eeb52d1b7b548f97e561"
+  },
+  {
+    "key": "@i43@:1-6 @i44@:1-2 @k4@(+8/20) Self-@i43@:@i47@:(1-10) @i28@ (free/occupied off hand):3/3 MC:50",
+    "before_sha256": "62170fc7f28134b4a845705cd24bde3fdf075ccb58805b6e6077abf07a115dd9",
+    "after": "@i43@:1-6 @i44@:1-2 @k4@(+8/20) на себе: @i43@:@i47@:(1-10) @i28@ (вільна/зайнята друга рука):3/3 Магічна складність:50",
+    "after_sha256": "60b87d289b335210f611c685f390ebeaf38c5b69beb696880766f7d6b9af4ea4"
+  },
+  {
+    "key": "@i43@:1-8 @i44@:1-10(+15) @i46@:20 ROH-@p78@ on self or enemy @i28@ (free/occupied off hand):9/11 MC:80",
+    "before_sha256": "31b8cbcc224add7d473b8e107ccf0585b7c83f919f347223a37c8150ecd74338",
+    "after": "@i43@:1-8 @i44@:1-10(+15) @i46@:20 Випадковий ефект при влучанні: @p78@ на себе або ворога @i28@ (вільна/зайнята друга рука):9/11 Магічна складність:80",
+    "after_sha256": "ac9eed9f46d798ee9a73230d2866add11536b9f2962760b25710ea3e5edc7532"
+  },
+  {
+    "key": "@i43@:1-8 ROH-@p36@, @p37@ or Spawn 3 Hostile Zombies @i44@:1-10 @i28@ (free/occupied off hand):10/12 Mana:16 CR(+2) MC:50",
+    "before_sha256": "1fb2b46cddd98f1c7ab698bcbbb57162baad6c2ee864caacab7cd834c7f2bb23",
+    "after": "@i43@:1-8 Випадковий ефект при влучанні: @p36@, @p37@ або викликає 3 ворожих зомбі @i44@:1-10 @i28@ (вільна/зайнята друга рука):10/12 Мана:16 Шанс критичного влучання(+2) Магічна складність:50",
+    "after_sha256": "5dfca657afee09b9f7866e0592d579909831ed6554a848c5f1e40824bb6b5cb8"
+  },
+  {
+    "key": "@i43@:1-8(+15) Aids enemy:ROH-Heal 45-65FT & @p62@ @i44@:1-5(+10) @i28@ (free/occupied off hand):8/10 MC:75",
+    "before_sha256": "2899de967bce3e242903e319655079d1999fd5c442a792db053f114429077022",
+    "after": "@i43@:1-8(+15) Допомагає ворогові. Випадковий ефект при влучанні: відновлює 45-65 од. втоми і @p62@ @i44@:1-5(+10) @i28@ (вільна/зайнята друга рука):8/10 Магічна складність:75",
+    "after_sha256": "c9d8f31d93b63edc8bfae9db69e6d1c92526176eaa3f5d6b3ec47a58ff27ee26"
+  },
+  {
+    "key": "@i43@:100-200 @i48@:5-20 Throw & use detonator[Untraceable]",
+    "before_sha256": "281f62d70ee5fe720a146b04d826a529c22b02ac7175c9036be8693520e24264",
+    "after": "@i43@:100-200 @i48@:5-20 Киньте й застосуйте детонатор [Не залишає слідів]",
+    "after_sha256": "85cb148cbc1a65860d38ded11e2c2b4ff531f7f1d310e6008fe6c576513def95"
+  },
+  {
+    "key": "@i43@:4-18 @i44@:3-12 dwarf/elf/align[@i43@:1-42 @i44@:1-24]@i28@ (free/occupied off hand):10/12",
+    "before_sha256": "75b637ac19882de0a77c48207569cbf781e00b0eb9a2901a03923df7b42d5f42",
+    "after": "@i43@:4-18 @i44@:3-12 залежить від раси (дворф/ельф) і Світогляду: [@i43@:1-42 @i44@:1-24]@i28@ (вільна/зайнята друга рука):10/12",
+    "after_sha256": "32ab22594ddfee520a2e8dce0009f3c53dffdb10ff2c2fbdb3230718809bed82"
+  },
+  {
+    "key": "@i43@:5-10(+20) @i44@:3-11 ROH-@p27@ @i28@ (free/occupied off hand):15/19 MC:80",
+    "before_sha256": "76e5e77ecacf287448ced10966742a695f2d060ffe714a1a6930ff6bb26e10f7",
+    "after": "@i43@:5-10(+20) @i44@:3-11 Випадковий ефект при влучанні: @p27@ @i28@ (вільна/зайнята друга рука):15/19 Магічна складність:80",
+    "after_sha256": "ec3a5ce684f92fb7af1dcda3fed879b0709fdfa81ac2db298777c71b6280a0d2"
+  },
+  {
+    "key": "@i43@:5-15(+15) @i44@:1-8(+8) ROH-@i48@:20-30 on self or enemy @i28@ (free/occupied off hand):9/11 MC:75",
+    "before_sha256": "f772b14d5f7724cbc6b8edb7420a606b592cd79053015a66d1ebcf327cb09418",
+    "after": "@i43@:5-15(+15) @i44@:1-8(+8) Випадковий ефект при влучанні: @i48@:20-30 на себе або ворога @i28@ (вільна/зайнята друга рука):9/11 Магічна складність:75",
+    "after_sha256": "6ef27d7a46c025c5340e04ee13ff4734ee9a7363d4da9ced67652d7a9f00a749"
+  },
+  {
+    "key": "@i43@:5-15(15) @s11@:(+4) ROH-@i43@:@i44@:(10-55) self or enemy double @i43@: on self. @i44@:1-5 @i8@(+5) @i28@ (free/occupied off hand):14/18 MC:90",
+    "before_sha256": "3276ba415c7eee435d241c162bccd09bb960c7ccb677146503a53eda917996a6",
+    "after": "@i43@:5-15(15) @s11@:(+4) Випадковий ефект при влучанні: @i43@:@i44@:(10-55) на себе або ворога, @i43@: по собі в подвійному розмірі. @i44@:1-5 @i8@(+5) @i28@ (вільна/зайнята друга рука):14/18 Магічна складність:90",
+    "after_sha256": "9378ee65669823c86b08bed4798b33a06f237f58e0d86dd244d3affa75ea5898"
+  },
+  {
+    "key": "@i43@:6-14 @i48@:2-20 @i44@:5-10 AoE @i46@:15 @i28@:12 TC:100",
+    "before_sha256": "f23dbe42e561fefb4985a168a586073848fbafdb6532cb729eb35b6b3af3b1ad",
+    "after": "@i43@:6-14 @i48@:2-20 @i44@:5-10 Дія по площі @i46@:15 @i28@:12 Технологічна складність:100",
+    "after_sha256": "5c8df08b394786af6921d90d38c9bc8a0996043055cb6a98b73dbdf9a701eaf7"
+  },
+  {
+    "key": "@i43@:6-15 @i44@:1-3 ROH-@p11@ @i28@ (free/occupied off hand):8/10 MC:40 [Chop]",
+    "before_sha256": "23f10650a53430b4dd2d6ae9792dd8da282e395a51ffa71bd309c36e6386ee94",
+    "after": "@i43@:6-15 @i44@:1-3 Випадковий ефект при влучанні: @p11@ @i28@ (вільна/зайнята друга рука):8/10 Магічна складність:40 [Рубає дерево без зношування]",
+    "after_sha256": "1fa13d629b95f54bc0632b986cc087d949ef68a0ae0256a314fb7f156f44f548"
+  },
+  {
+    "key": "@i51@:2 @i43@:+1 Sturdy pair of Gloves [Crafting]",
+    "before_sha256": "0bbb68c6994d13769fdcbfb758f8b96d87dc8886d969410e935d8332ff2ba652",
+    "after": "@i51@:2 @i43@:+1 Пара міцних рукавиць [Виготовлення]",
+    "after_sha256": "ba7614d99732f9e0910f3550e0e23a54352c77b6e6eccb8f0d7b27cb1e6deb6e"
+  },
+  {
+    "key": "@i51@:5 @i43@:+3 AR:(+100%) @i52@(-200%) DOT:@i44@,@i47@ MC:30 ROCH:Self-@i47@:1-10",
+    "before_sha256": "f9d70146a466a2d18cd666dc3a16463e059023cd50041bfbe57cd9caa947354b",
+    "after": "@i51@:5 @i43@:+3 Усі опори:(+100%) @i52@(-200%) Періодичне ушкодження:@i44@,@i47@ Магічна складність:30 Випадковий ефект при критичному влучанні: на себе: @i47@:1-10",
+    "after_sha256": "38ec1e65fba85ec5cde4d4b4044f1643e6753d036d0da0e1a2fede6c0a6f72a0"
+  },
+  {
+    "key": "@s1@:-3 @s3@:+2 @s7@:+1 when carried [Quest]",
+    "before_sha256": "b014df16873d7b24ebe98025007e65f39d8fe1f7aac3438266c99ed177b36147",
+    "after": "@s1@:-3 @s3@:+2 @s7@:+1 поки предмет у вас [Завдання]",
+    "after_sha256": "0661475ce17a16339317a70d32aa6181294c4bc2f85ca49e1cf67cf4e71a0e78"
+  },
+  {
+    "key": "Causes blindness for 10sec. @i45@:-30 for affected enemies.",
+    "before_sha256": "c5eb14a25317f1880bbcae71b4bbb7ce9291b8bb61d4468639621c30d63c691a",
+    "after": "Засліплює ворогів на 10 с. Для засліплених ворогів: @i45@:-30.",
+    "after_sha256": "9d9674d18fd16adbc3836162d6e8b1778ca2d55db7039584767c28f354f32fcd"
+  },
+  {
+    "key": "Creates 3x3 poison curtain @i47@:15-25 per sec. lasts 30 sec.",
+    "before_sha256": "d13f45a017eb6bb927ed6299f5c71633a049e4fcf49e7b854740f36418f261f2",
+    "after": "Створює отруйну завісу 3×3: @i47@:15-25 щосекунди протягом 30 с.",
+    "after_sha256": "55f9a57c27f2987799c8508eb6e9911a8981f9522cdef6ff4f9cc547f8e6971b"
+  },
+  {
+    "key": "Creates undead follower from targeted corpse for 6 min.",
+    "before_sha256": "f257d2ca05b70e0ccaadb58f039480bd863394026e5b180eb27e4f9ee3196586",
+    "after": "На 6 хв оживляє вибраний труп. Ця нежить стає вашим послідовником.",
+    "after_sha256": "0edfc604b070fd9eb0d114fadd3c9a7713092c4b9b962313acc630411fb18c66"
+  },
+  {
+    "key": "Deals @i44@:10+CurrentFT to the target [Crafting]",
+    "before_sha256": "93963cf1987aa65501e057f0a9f3751b4773375fa613dc9dd4520e6b565a82b1",
+    "after": "Ушкодження цілі: @i44@:10+поточна втома цілі [Виготовлення]",
+    "after_sha256": "c3913c7e53a8665110b0bf5b6df3c3724a0a122f4469025fbae76ef004c58f22"
+  },
+  {
+    "key": "Deals @i44@:10+CurrentFT to the targets",
+    "before_sha256": "f3fb251790d480cd6888924ad0dfbc22ba966ccc0069879d7709187e5af1203b",
+    "after": "Ушкодження кожної цілі: @i44@:10+її поточна втома",
+    "after_sha256": "d3f8fc0041a2c74c82cee942209df14ff068452202bbc9a6c61453dc2713e856"
+  },
+  {
+    "key": "Halves the target's @s6@ for 60 sec.",
+    "before_sha256": "e813cabe44381840e237bc042846b8eb5383f8c65a6a44c16f10292bd7f244af",
+    "after": "На 60 с показник цілі «@s6@» зменшується вдвічі.",
+    "after_sha256": "42a46d5bd205efb6905bc5db198d2085109f1df7099f8d91fc9509e5d95a535d"
+  },
+  {
+    "key": "Poison leaks across this robotic spider's legs.",
+    "before_sha256": "1dddf3747e84410118470d5d2c990b68f77607f7f70ae59b7f58e7b7f81ccd4e",
+    "after": "По лапах цього робота-павука стікає отрута.",
+    "after_sha256": "1bc23dae1cc62d685016d0b870b5fa29a007668299c2877403fb49f3bd4f1dcc"
+  },
+  {
+    "key": "Spawns a mighty halfling for aid if you won ancient game.",
+    "before_sha256": "75bd20c893f193cc12ba8e18e63a93b2ba798866d34becfc9bb6b44645fdc2f1",
+    "after": "Викликає на допомогу могутнього половинчика, якщо ви виграли в давню гру.",
+    "after_sha256": "b73c83bc4ae031f2abd571673361c06d63b41899e4bfbc152cfdda5286867c31"
+  },
+  {
+    "key": "Spawns a random enemy '@p53@' animal on target.",
+    "before_sha256": "9fa8d23289d8e5ce29efedc7587beea1b3c934eb1c82a6f3ec4c535a8c307f54",
+    "after": "Викликає поруч із ціллю випадкового ворожого звіра із закляття «@p53@».",
+    "after_sha256": "86604e667ce651b5b39cb68f3029dcd887fcd5f3310eec1cf276becb69ba8588"
+  },
+  {
+    "key": "Train your party members up to your level.",
+    "before_sha256": "41c51d96e42bcb5e6b628a5b69294656bac961ff073af71a4ca6495c3c19f076",
+    "after": "Навчання підвищує рівень супутників до вашого.",
+    "after_sha256": "e7214076c78b49966f4f33bc0ed5fef3422619e5db73bedad4e03a6b130a3cea"
+  },
+  {
+    "key": "Wherever is Roseborough, I should ask locals about it.",
+    "before_sha256": "eb6f97226ae04c992de6969565355d15272218df210dde858e57400c3a69642f",
+    "after": "Де ж той Роузборо? Треба розпитати місцевих.",
+    "after_sha256": "1a6625a2aec45135b612c51b97d38050fe3a6cfa9943d9f684872d6acb0abef7"
+  },
+  {
+    "key": "[Crafting: @t0@] Used for anxiety in folk medicine.",
+    "before_sha256": "4712ef5cb1fc8f1d7db0ff3c80f4ffd6f119d918ad24cdb584b2debb7c391a86",
+    "after": "[Виготовлення: @t0@] У народній медицині застосовують проти тривоги.",
+    "after_sha256": "621b14985845b53192895aec8fb8289874e8fefdb4c65a5c08fe5f7a6b0dfe7a"
+  },
+  {
+    "key": "[Crafting: @t5@] Popular in industrial quality devices",
+    "before_sha256": "e99c1d24c30ff8d92e141c0b12617dd4e92b6a832c6b6a9f37046e9acccf6eb7",
+    "after": "[Виготовлення: @t5@] Часто трапляється в обладнанні промислового класу",
+    "after_sha256": "41aeef05bed79e6162de5466b7b8e580a216194c0b4904bd4962ef25ced2b501"
+  },
+  {
+    "key": "[Offering][Valuable] Unfaceted Ruby Gem.",
+    "before_sha256": "632940e5c8623c8b2033d60dcc92e1875b13b97d581940ff116b57c7ba5307ab",
+    "after": "[Підношення][Цінне] Рубін без огранювання.",
+    "after_sha256": "8070e0ac378a971cc794ed3bfbfb9603e72f93c566827c7b624b934fa0a0f113"
+  },
+  {
+    "key": "[Quest] Strongbox of Tavern owner.",
+    "before_sha256": "bbd37660d7d6c37973a9c0d740859957c529a2dbfea4a1a7378fb3c13437e099",
+    "after": "[Завдання] Міцна скринька власника таверни.",
+    "after_sha256": "5470a02b425bdf45bbe06911d8caeb8344f967092e8b2dcc94587c7017d83937"
+  },
+  {
+    "key": "[Quest] This part will undo all the damage.",
+    "before_sha256": "645bddbee9c9667069e90c39e84f41f81debf75c80f028b0e0bd1625c4592fca",
+    "after": "[Завдання] Ця деталь усуне всі пошкодження.",
+    "after_sha256": "c56f40131b1542df39329abc5113cb09f2ad7c4847d15d81983cdeadad8c87ee"
+  },
+  {
+    "key": "[Quest] Usable only by master locksmith.",
+    "before_sha256": "371431ab2a1ed23289a2c593ad044163c7d88a4f60bbc7f2509a4c8c254f7a0a",
+    "after": "[Завдання] Скористатися може лише майстер зі зламування замків.",
+    "after_sha256": "c451423cd87efc1ca9c0d49ae2526314fbaf4ade71b4debaf48daa511f05c782"
+  },
+  {
+    "key": "[Valuable] Unfaceted Diamond Gem.",
+    "before_sha256": "3db51e583d7eb289ef85a8c2a0a7c85537d5be0f59a6e4f0cfafd73f02bcdac0",
+    "after": "[Цінне] Алмаз без огранювання.",
+    "after_sha256": "948d497bf7d838a537ce31f0db6559ec61b2b6dc8df91f23a1dfcbbcbf933278"
+  },
+  {
+    "key": "[Valuable] Unfaceted Emerald Gem.",
+    "before_sha256": "e9186827e8cb91b769c92b19e3a4d2f87b6f9f328468aa3970ddaf1178712061",
+    "after": "[Цінне] Смарагд без огранювання.",
+    "after_sha256": "091491f32000f22e05bfca480477e26efcdf798dea6b835ab8f699001e975e43"
+  },
+  {
+    "key": "[Valuable] Unfaceted Sapphire Gem.",
+    "before_sha256": "7fff7e809b3937dda2df2a18cb93e15b824a62487b9acfa9d734b4c81441e0d6",
+    "after": "[Цінне] Сапфір без огранювання.",
+    "after_sha256": "a4bb3673f4c27ee722aaa6e45c64c432a5c4237e87409ef6fea329d386d33a5e"
+  }
+]

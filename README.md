@@ -10,11 +10,13 @@ The pack translates the interface and the Arcanum campaign, including the tutori
 
 With Renaissance 2.6.0 and 2.6.1, use the Modern UI for Cyrillic. If text becomes unreadable after F9, press F9 again.
 
-## Build version 1.0.5
+## Build version 1.0.6
 
 The launcher allows this pack on Renaissance **2.6.0–2.9.9** (inclusive). Earlier builds were tested on **2.6.0 and 2.6.1**. For the **2.6.3 candidate**, Adraenor reported that a local build covered all 1,187 exported interface keys, and the project architect reviewed the new strings. This does not verify in-game behavior on 2.6.3.
 
 For 1.0.5, the independent source review confirmed that all 48 added interface keys from [#11](../../pull/11) are present in the 1,235-key export of [engine commit `281f3b4c`](https://github.com/adraenor/arcanum-modern/commit/281f3b4c524659d568e9fcc7621db0e8c6e62080). Adraenor reported checking all 48 lookups and keyboard settings at 100% and 150% text size on macOS before the version bump. This is not independent in-game acceptance of 1.0.5.
+
+For 1.0.6, [#14](../../pull/14) adds 47 genuinely new HD-files window labels, and [#18](../../pull/18) corrects 45 existing interface descriptions through exact-key replacement. The source build was checked against the exact published 1.0.5 pack; the two held descriptions and all other translations and original notices are unchanged. This is AI-assisted proofreading, not a claim of full native-speaker or campaign acceptance.
 
 Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.1/arcanum-uk-1.0.1.zip) and a checkout of [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern).
 
@@ -22,7 +24,9 @@ Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.
 python3 build.py arcanum-uk-1.0.1.zip ../arcanum-modern
 ```
 
-The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. Publish `dist/arcanum-uk-1.0.5.zip` and `dist/SHA256SUMS.txt` together, then update the Renaissance catalogue with the new metadata and checksum.
+The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. The proofreading layer replaces only 45 existing interface descriptions, with exact before/after value hashes; it fails on missing, duplicate or changed keys. Other interface rows, including the HD-files additions, are unchanged.
+
+Run `python3 -B test_proofread.py` for the replacement checks. After exact review and acceptance, publish `dist/arcanum-uk-1.0.6.zip` and `dist/SHA256SUMS.txt` as a new immutable 1.0.6 release, then update the Renaissance catalogue separately. **Do not replace the published 1.0.5 ZIP or its checksum.**
 
 ## Credits
 

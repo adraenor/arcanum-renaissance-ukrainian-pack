@@ -154,3 +154,6 @@ You can play now: movies keep downloading in the background, maps continue at th
 You can play now: movies keep downloading in the background.	Можна грати: ролики довантажаться у фоні.
 about %d min left	залишилося близько %d хв
 Edge scroll speed	Швидкість біля краю
+Points spent %d/5 · Rank %d/20 · Modifier %+d	Вкладено очок %d/5 · Ранг %d/20 · Модифікатор %+d
+Next point · Requires %s %d · Gain %+d	Наступне очко · Потрібно %s %d · Приріст %+d
+No immediate gain. Repeat the action to spend the point.	Зараз навичка не покращиться. Повторіть дію, щоб витратити очко.

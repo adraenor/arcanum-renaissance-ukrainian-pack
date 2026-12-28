@@ -25,7 +25,13 @@ Downloading language…	Завантаження мовного пакета…
 Environment override	Задано змінною середовища
 Game language	Мова гри
 Generate (about 8 GB)	Створити (близько 8 ГБ)
+Prepare (about 8 GB)	Підготувати (близько 8 ГБ)
 Generate HD maps?	Створити HD-мапи?
+Resume from Options > Graphics > Clearer local maps.	Продовжити можна в розділі «Налаштування > Графіка > Чіткі мапи локацій».
+5 to 10 min depending on your PC  ·  About 8 GB on disk, plus temporary space	5–10 хв залежно від ПК · близько 8 ГБ на диску, плюс місце для тимчасових файлів
+Maps of towns and dungeons are made from your installed game files.	Мапи міст і підземель створюються з файлів встановленої гри.
+Button label size	Розмір написів на кнопках
+Clearer local maps	Чіткі мапи локацій
 LT + left (-) / right (+) · LB/RB (section)	LT + ліворуч (-) / праворуч (+) · LB/RB (розділ)
 LT + up/down: adjust points · LB/RB: switch sections	LT + вгору/вниз: розподілити очки · LB/RB: змінити розділ
 Language change cancelled	Зміну мови скасовано

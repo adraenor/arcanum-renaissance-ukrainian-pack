@@ -26,6 +26,33 @@ Environment override	Задано змінною середовища
 Game language	Мова гри
 Generate (about 8 GB)	Створити (близько 8 ГБ)
 Generate HD maps?	Створити HD-мапи?
+Welcome to Arcanum Renaissance. Move with [LS] and point with [RS]. Confirm with [A] and go back with [B]. Press [View] to skip optional lessons.	Ласкаво просимо до Arcanum Renaissance. Рухайтеся за допомогою [LS], вказуйте за допомогою [RS]. Натисніть [A] для підтвердження, [B] для повернення або [View], щоб пропустити необов’язкові уроки.
+Face the guard and interact [A]. Choose a reply with [D-pad] and confirm [A] to invite him along.	Поверніться до вартового і взаємодійте [A]. Виберіть відповідь [D-pad] й підтвердіть [A], щоб покликати його із собою.
+Tilt [LS] to walk with the guard. Push it all the way to run. His portrait shows his health and fatigue.	Нахиліть [LS], щоб іти з вартовим. Відхиліть його до упору, щоб бігти. На портреті вартового видно його здоров’я та втому.
+Zoom in with [RT] and out with [LT].	[RT] наближає, [LT] віддаляє.
+Press [Down] to open your inventory. Use [D-pad] to move between items.	Натисніть [Down], щоб відкрити інвентар. Переходьте між предметами [D-pad].
+Select the search box [A]. On Steam Deck, press [Steam] + [DeckX] together to type. Clear the search afterwards.	Виберіть поле пошуку [A]. На Steam Deck для введення натисніть [Steam] + [DeckX] одночасно. Потім очистіть пошук.
+Point at Weapons with [RS] and confirm [A] to filter your pack.	Наведіть [RS] на «Зброя» й підтвердіть [A], щоб відфільтрувати наплічник.
+Select All [A], then point at an item with [RS] to read its details.	Виберіть «Усі» [A], потім наведіть [RS] на предмет, щоб прочитати подробиці.
+Close your pack [B]. Hold [LB], then squeeze [LT] to see the second set of quick slots.	Закрийте наплічник [B]. Утримуйте [LB], потім натисніть [LT], щоб побачити другий набір швидких комірок.
+Point at the small link on the guard’s portrait with [RS] and confirm [A] to detach him.	Наведіть [RS] на маленьку ланку на портреті вартового й підтвердіть [A], щоб відокремити його.
+Press L3 to switch to the guard, then move him towards the fireplace with [LS].	Натисніть L3, щоб перемкнутися на вартового, і підведіть його до каміна [LS].
+Press [Right] to open the island map.	Натисніть [Right], щоб відкрити мапу острова.
+Use [LT] / [RT] to zoom on the map. Pan with [LS] and point with [RS].	Масштабуйте мапу [LT] / [RT]. Рухайте її [LS], вказуйте [RS].
+Close the map [B]. Press [Up] to open the journal.	Закрийте мапу [B]. Натисніть [Up], щоб відкрити журнал.
+Open Quests [A]. Point at In progress with [RS] and confirm [A] to filter the list.	Відкрийте «Завдання» [A]. Наведіть [RS] на «Виконується» й підтвердіть [A], щоб відфільтрувати список.
+Close the journal [B]. Press [Left] to open your character sheet. Switch sections with [LB] / [RB].	Закрийте журнал [B]. Натисніть [Left], щоб відкрити лист персонажа. Розділи перемикаються [LB] / [RB].
+Close your sheet [B]. Hold [RB], point at Magic and release. Highlight Agility of Fire, open quick slots [X], choose slot two and confirm [A].	Закрийте лист персонажа [B]. Утримуйте [RB], наведіть на «Магія» й відпустіть. Виділіть «Спритність вогню», відкрийте швидкі комірки [X], виберіть другу комірку й підтвердіть [A].
+Go back [B] and open Skills with [RB] wheel. Highlight Pick Pocket, open quick slots [X] and confirm slot three [A].	Поверніться [B] і відкрийте розділ «Навички» через кругове меню [RB]. Виділіть навичку «Кишенькова крадіжка», відкрийте швидкі комірки [X] і підтвердіть третю комірку [A].
+Close the panel [B]. Hold [RB], point at Schematics and release to see crafting components.	Закрийте панель [B]. Утримуйте [RB], наведіть на «Схеми» й відпустіть, щоб побачити компоненти для створення предметів.
+Go back [B] and choose Rest from [RB] wheel to see how long you can rest.	Поверніться [B] і виберіть «Відпочинок» у круговому меню [RB], щоб дізнатися, скільки можна відпочивати.
+The exits are open. Press [Right]. Mark a route east with [RS] and confirm [A]. Select Follow the plotted route [A].	Виходи відкрито. Натисніть [Right]. Позначте маршрут на схід [RS] і підтвердіть [A]. Виберіть «Рухатися за маршрутом» [A].
+Move east with [LS] to find the three wolves. Use the top face button [Y] to enter combat. Stay in turn-based mode.	Ідіть на схід [LS], щоб знайти трьох вовків. Верхньою кнопкою [Y] почніть бій. Залишайтеся в покроковому режимі.
+Click [R3] to cycle targets. Attack [A], then click [L3] to end your turn.	Натисніть [R3], щоб перемикати цілі. Атакуйте [A], потім натисніть [L3], щоб завершити хід.
+Point at the highlighted companion control with [RS] and confirm [A] to switch between manual and automatic turns.	Наведіть [RS] на підсвічений перемикач керування супутниками й підтвердіть [A], щоб перемикатися між ручними й автоматичними ходами.
+Point at the combat log with [RS] and open it [A] to review attacks. Defeat all three wolves.	Наведіть [RS] на журнал бою й відкрийте його [A], щоб переглянути атаки. Переможіть усіх трьох вовків.
+[LS]: pan · LT / RT: zoom	[LS]: рух камери · LT / RT: масштаб
+%s: quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: швидка комірка. %s: використати або передати. L3: забрати все, завершити хід або змінити персонажа. R3: наступна ціль. Інвентар: LT/RT — фільтр. Мапа: [LS]. %s / %s / Start: пропустити ролик.
 Next character (Tab)	Наступний персонаж (Tab)
 LT + left (-) / right (+) · LB/RB (member) · RT (section)	LT + ліворуч (-) / праворуч (+) · LB/RB (герой) · RT (розділ)
 LT + left (-) / right (+) · LB/RB (section)	LT + ліворуч (-) / праворуч (+) · LB/RB (розділ)

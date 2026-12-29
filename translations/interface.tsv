@@ -106,7 +106,10 @@ Critical failure severity	Тяжкість критичної невдачі
 Critical hit chance	Імовірність критичного удару
 Critical hit severity	Сила критичного удару
 Electrical resistance	Опір електриці
-End turn	Завершити хід
+End turn	Кінець ходу
+Allies: AI	Загін: ШІ
+Allies: you	Загін: ви
+Log	Журнал
 Enemy turn	Хід супротивника
 Experience gain	Отримуваний досвід
 Fatigue	Втома

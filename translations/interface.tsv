@@ -212,3 +212,24 @@ Previous party member	Попередній персонаж групи
 Next party member	Наступний персонаж групи
 Convert to HD	Перетворити на HD
 HD map ready	HD-мапа готова
+Movement keys move you.	Клавіші рухають персонажа.
+Movement keys pan the view.	Клавіші рухають камеру.
+HD	HD
+Original	Оригінал
+HD (saved)	HD (збережено)
+Original (saved)	Оригінал (збережено)
+HD (selected)	HD (вибрано)
+Original (selected)	Оригінал (вибрано)
+Applying original textures…	Вмикаються оригінальні текстури…
+Applying HD textures…	Вмикаються HD-текстури…
+Using original textures while Improved graphics is off.	Показано оригінальні текстури: покращену графіку вимкнено.
+Install a compatible texture pack to use HD.	Для HD установіть сумісний пакет текстур.
+This display mode does not support HD textures.	Цей режим екрана не підтримує HD-текстури.
+Using original textures: this scene does not support HD.	Показано оригінальні текстури: ця сцена не підтримує HD.
+Using original textures: not enough memory for HD.	Показано оригінальні текстури: для HD бракує пам’яті.
+Using original textures while the HD scene is prepared.	Показано оригінальні текстури, доки готується HD-сцена.
+Using original textures: HD textures are unavailable.	Показано оригінальні текстури: HD-текстури недоступні.
+HD rendering will resume after the display resets.	HD-режим повернеться після перезапуску екрана.
+HD textures are not available yet.	HD-текстури поки недоступні.
+Graphics: Classic / HD	Графіка: класика / HD
+Turn on Improved graphics in Options to switch world textures.	Щоб змінити текстури світу, увімкніть покращену графіку в налаштуваннях.

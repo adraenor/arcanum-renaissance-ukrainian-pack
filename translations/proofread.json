@@ -268,5 +268,11 @@
     "before_sha256": "7fff7e809b3937dda2df2a18cb93e15b824a62487b9acfa9d734b4c81441e0d6",
     "after": "[Цінне] Сапфір без огранювання.",
     "after_sha256": "a4bb3673f4c27ee722aaa6e45c64c432a5c4237e87409ef6fea329d386d33a5e"
+  },
+  {
+    "key": "Advanced",
+    "before_sha256": "4d43a56498b6768a916075345de52560c3b173e453d10b885e1748efa71474d7",
+    "after": "Додатково",
+    "after_sha256": "f75b033a67d639f140d5fa0059ad6d17605a9111dd6481f8104c28ec3801baf7"
   }
 ]

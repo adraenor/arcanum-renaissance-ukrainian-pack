@@ -198,7 +198,7 @@ Videos	Ролики
 HD files cannot be installed safely on this type of drive.	На цей тип диска не можна безпечно встановити файли HD.
 movies	ролики
 portraits	портрети
-story slides	сюжетні картинки
+story slides	сюжетні ілюстрації
 world map	мапа світу
 In HD: %s.	У HD: %s.
 Nothing can be downloaded: the system did not start ArcanumModern/hd/hd-media-helper. Allow it to run, then start the game again.	Завантажити нічого не можна: система не запустила ArcanumModern/hd/hd-media-helper. Дозвольте його запуск і запустіть гру знову.
@@ -229,5 +229,5 @@ Previous party member	Попередній персонаж групи
 Next party member	Наступний персонаж групи
 Convert to HD	Перетворити на HD
 HD map ready	HD-мапа готова
-Older releases	Попередні випуски
+Older releases	Попередні версії
 Visit project	Сторінка проєкту

@@ -212,3 +212,24 @@ Previous party member	Попередній персонаж групи
 Next party member	Наступний персонаж групи
 Convert to HD	Перетворити на HD
 HD map ready	HD-мапа готова
+Item menu · LB/RB: member · LT/RT: filter	Дії · LB/RB: персонаж · LT/RT: фільтр
+Item menu · LT/RT: filter	Дії · LT/RT: фільтр
+Give to %s	Передати — %s
+small	малий
+medium	середній
+large	великий
+Requires %s %s (%s has %s).	Потрібно %s %s (%s — %s).
+Not during combat.	У бою не можна.
+%s cannot take this item.	%s не може взяти цей предмет.
+Size: %s. Size worn by %s: %s.	Розмір: %s. Персонаж %s носить розмір: %s.
+%s cannot use this item.	%s не може користуватися цим предметом.
+Low strength	Недостатньо сили
+%s: %d. The weapon needs %d. Each missing point takes 5 off the chance to hit. Damage and speed do not change.	%s: %d. Зброя потребує %d. Кожне очко, якого бракує, знижує шанс влучити на 5. Шкода й швидкість не змінюються.
+Equip	Надягнути
+Take off	Зняти
+Read	Прочитати
+Use	Використати
+Send to	Передати
+Drop	Викинути
+Return to your inventory. Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Поверніться до інвентарю. Виберіть зілля й відкрийте його меню [X]. Виберіть «Призначити швидку комірку» [A] і підтвердьте першу комірку [A].
+%s: item menu or quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: меню предмета або швидка комірка. %s: використати або передати. L3: забрати все, завершити хід або змінити персонажа. R3: наступна ціль. Інвентар: LT/RT — фільтр. Мапа: [LS]. %s / %s / Start: пропустити ролик.

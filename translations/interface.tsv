@@ -260,3 +260,6 @@ Highlight the gold coins and open the item menu with the left face button [X]. U
 Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Виберіть зілля й відкрийте його меню [X]. Виберіть «Призначити швидку комірку» [A] і підтвердьте першу комірку [A].
 Subtitles	Субтитри
 Movies and ending slides.	Відеоролики й фінальні слайди.
+Points spent %d/5 · Rank %d/20 · Modifier %+d	Вкладено очок %d/5 · Ранг %d/20 · Модифікатор %+d
+Next point · Requires %s %d · Gain %+d	Наступне очко · Потрібно %s %d · Приріст %+d
+No immediate gain. Repeat the action to spend the point.	Зараз навичка не покращиться. Повторіть дію, щоб витратити очко.

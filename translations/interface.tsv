@@ -198,7 +198,8 @@ Edge scroll speed	Швидкість біля краю
 Character portraits	Портрети персонажів
 Item icons	Значки предметів
 Videos	Ролики
-HD files cannot be installed safely on this type of drive.	На цей тип диска не можна безпечно встановити файли HD.
+HD files cannot be installed safely on this type of drive.	На цей тип диска не можна безпечно встановити HD-текстури.
+HD textures cannot be installed safely on this type of drive.	На цей тип диска не можна безпечно встановити HD-текстури.
 movies	ролики
 portraits	портрети
 story slides	сюжетні ілюстрації
@@ -292,7 +293,7 @@ Delete?	Видалити?
 Download all	Завантажити все
 Everything is installed  ·  Free %s	Усе встановлено  ·  Вільно %s
 HD artwork	HD-арт
-HD files	HD-файли
+HD textures	HD-текстури
 HD movies	HD-відео
 HD world textures	HD-текстури світу
 Incomplete, %s	Завантажено не все: %s
@@ -302,6 +303,6 @@ Off brings back the original look.	Якщо вимкнути, гра вигля�
 Portraits, story slides	Портрети, слайди сюжету
 Press again to delete %s.	Натисніть ще раз, щоб видалити %s.
 Ready, %s	Готово: %s
-The original look. HD files are kept.	Початковий вигляд. HD-файли збережено.
+The original look. HD textures are kept.	Початковий вигляд. HD-текстури збережено.
 Turn on Improved graphics first.	Спершу ввімкніть покращену графіку.
 You can play during the download.	Під час завантаження можна грати.

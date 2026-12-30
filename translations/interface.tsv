@@ -178,6 +178,8 @@ Movies	Ролики
 Movies %s	Ролики %s
 No connection	Немає з’єднання
 No connection. The downloaded part is kept.	Немає з’єднання. Завантажене збережено.
+High demand, try again later	Високе навантаження, спробуйте пізніше
+The downloaded part is kept.	Завантажене збережено.
 Not enough disk space.	Бракує місця на диску.
 Not installed	Не встановлено
 Prepare %s	Підготувати: %s

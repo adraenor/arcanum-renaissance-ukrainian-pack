@@ -106,7 +106,10 @@ Critical failure severity	Тяжкість критичної невдачі
 Critical hit chance	Імовірність критичного удару
 Critical hit severity	Сила критичного удару
 Electrical resistance	Опір електриці
-End turn	Завершити хід
+End turn	Кінець ходу
+Allies: AI	Загін: ШІ
+Allies: you	Загін: ви
+Log	Журнал
 Enemy turn	Хід супротивника
 Experience gain	Отримуваний досвід
 Fatigue	Втома
@@ -163,6 +166,9 @@ Downloading in the background	Фонове завантаження
 Free %s	Вільно: %s
 If you stop, the maps already made are kept.	Якщо зупинити, готові мапи збережуться.
 Improve graphics?	Покращити графіку?
+Without movies	Без роликів
+If you continue without installing, you will not be asked again. You can download later in Options > Graphics.	Якщо продовжити без встановлення, запитання більше не з’явиться. Завантажити можна пізніше: «Налаштування > Графіка».
+You can play. To continue the download, open Options > Graphics.	Можна грати. Щоб продовжити завантаження, відкрийте «Налаштування > Графіка».
 Improved graphics files	Файли покращеної графіки
 Improved movies are not available for download yet.	Покращені ролики поки не можна завантажити.
 Already installed	Уже встановлено
@@ -192,6 +198,20 @@ Edge scroll speed	Швидкість біля краю
 Character portraits	Портрети персонажів
 Item icons	Значки предметів
 Videos	Ролики
+HD files cannot be installed safely on this type of drive.	На цей тип диска не можна безпечно встановити файли HD.
+movies	ролики
+portraits	портрети
+story slides	сюжетні ілюстрації
+world map	мапа світу
+In HD: %s.	У HD: %s.
+Nothing can be downloaded: the system did not start ArcanumModern/hd/hd-media-helper. Allow it to run, then start the game again.	Завантажити нічого не можна: система не запустила ArcanumModern/hd/hd-media-helper. Дозвольте його запуск і запустіть гру знову.
+The places you walk through keep their original graphics.	Місця, якими ви ходите, залишаються з оригінальною графікою.
+Refusing deletes %s already received.	У разі відмови буде видалено вже отримане: %s.
+The movies need %s more space. The pictures will be installed now.	Для роликів бракує %s. Картинки встановляться зараз.
+Downloading	Завантаження
+You can play now: the download continues in the background.	Можна грати: завантаження триватиме у фоні.
+Pictures	Картинки
+Nothing is available for download yet.	Завантажувати поки нічого.
 Story slides	Сюжетні ілюстрації
 World map	Мапа світу
 Detailed local maps	Докладні локальні мапи
@@ -212,6 +232,37 @@ Previous party member	Попередній персонаж групи
 Next party member	Наступний персонаж групи
 Convert to HD	Перетворити на HD
 HD map ready	HD-мапа готова
+Older releases	Попередні версії
+Visit project	Сторінка проєкту
+Item menu · LB/RB: member · LT/RT: filter	Дії · LB/RB: персонаж · LT/RT: фільтр
+Item menu · LT/RT: filter	Дії · LT/RT: фільтр
+Give to %s	Передати — %s
+small	малий
+medium	середній
+large	великий
+Requires %s %s (%s has %s).	Потрібно %s %s (%s — %s).
+Not during combat.	У бою не можна.
+%s cannot take this item.	%s не може взяти цей предмет.
+Size: %s. Size worn by %s: %s.	Розмір: %s. Персонаж %s носить розмір: %s.
+%s cannot use this item.	%s не може користуватися цим предметом.
+Low strength	Недостатньо сили
+%s: %d. The weapon needs %d. Each missing point takes 5 off the chance to hit. Damage and speed do not change.	%s: %d. Зброя потребує %d. Кожне очко, якого бракує, знижує шанс влучити на 5. Шкода й швидкість не змінюються.
+Equip	Надягнути
+Take off	Зняти
+Read	Прочитати
+Use	Використати
+Send to	Передати
+Drop	Викинути
+Return to your inventory. Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Поверніться до інвентарю. Виберіть зілля й відкрийте його меню [X]. Виберіть «Призначити швидку комірку» [A] і підтвердьте першу комірку [A].
+%s: item menu or quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: меню предмета або швидка комірка. %s: використати або передати. L3: забрати все, завершити хід або змінити персонажа. R3: наступна ціль. Інвентар: LT/RT — фільтр. Мапа: [LS]. %s / %s / Start: пропустити ролик.
+In your inventory, right-click the stack of gold coins. Under Send to, choose the guard. Set the amount and confirm.	В інвентарі клацніть правою кнопкою миші на стосі золотих монет. У розділі «Передати» виберіть вартового. Укажіть кількість і підтвердьте передачу.
+Highlight the gold coins and open the item menu with the left face button [X]. Under Send to, select the guard [A]. Set the amount and confirm [A].	Виберіть золоті монети й відкрийте меню лівою лицьовою кнопкою [X]. У розділі «Передати» виберіть вартового [A]. Укажіть кількість і підтвердьте передачу [A].
+Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Виберіть зілля й відкрийте його меню [X]. Виберіть «Призначити швидку комірку» [A] і підтвердьте першу комірку [A].
+Subtitles	Субтитри
+Movies and ending slides.	Відеоролики й фінальні слайди.
+Points spent %d/5 · Rank %d/20 · Modifier %+d	Вкладено очок %d/5 · Ранг %d/20 · Модифікатор %+d
+Next point · Requires %s %d · Gain %+d	Наступне очко · Потрібно %s %d · Приріст %+d
+No immediate gain. Repeat the action to spend the point.	Зараз навичка не покращиться. Повторіть дію, щоб витратити очко.
 Movement keys move you.	Клавіші рухають персонажа.
 Movement keys pan the view.	Клавіші рухають камеру.
 HD	HD

@@ -10,7 +10,7 @@ The pack translates the interface and the Arcanum campaign, including the tutori
 
 With Renaissance 2.6.0 and 2.6.1, use the Modern UI for Cyrillic. If text becomes unreadable after F9, press F9 again.
 
-## Build version 1.0.8
+## Build version 1.0.9
 
 The launcher allows this pack on Renaissance **2.7.4–2.9.9** (inclusive). Earlier builds were tested on **2.6.0 and 2.6.1**. For the **2.6.3 candidate**, Adraenor reported that a local build covered all 1,187 exported interface keys, and the project architect reviewed the new strings. This does not verify in-game behavior on 2.6.3.
 
@@ -22,6 +22,8 @@ For 1.0.7, [#22](../../pull/22) and [#23](../../pull/23) add the HD media and pa
 
 Version 1.0.8 adds Ukrainian subtitles for the cinematics and ending slides (51 files, 262 cues), the shorter combat buttons ([#30](../../pull/30)), the item menu, equipment requirements and gamepad tutorial ([#31](../../pull/31)), and the skill rank labels ([#21](../../pull/21)). The subtitles were translated from the English set in Renaissance with AI assistance and keep its timings. The pack covers all 1,265 interface keys exported from the engine on 2026-12-29. It needs Renaissance 2.7.4 or later, because older launchers reject packs with subtitles; they keep offering 1.0.7.
 
+For 1.0.9, [#33](../../pull/33) adds the two messages shown when the HD download service is overloaded. The pack covers all 1,320 interface keys exported from the engine on 2026-12-30. This was checked by key comparison.
+
 Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.1/arcanum-uk-1.0.1.zip) and a checkout of [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern).
 
 ```sh
@@ -32,7 +34,7 @@ The script checks the original ZIP against its pinned SHA-256, applies `translat
 
 Subtitles are UTF-8 SubRip files in `translations/module/movies/` and `translations/module/sound/speech/slide/`, named after the media they caption.
 
-Run `python3 -B test_proofread.py` for the replacement checks. After exact review and acceptance, publish `dist/arcanum-uk-1.0.8.zip` and `dist/SHA256SUMS.txt` as a new immutable 1.0.8 release, then update the Renaissance catalogue separately. **Do not replace a published ZIP or its checksum.**
+Run `python3 -B test_proofread.py` for the replacement checks. After exact review and acceptance, publish `dist/arcanum-uk-1.0.9.zip` and `dist/SHA256SUMS.txt` as a new immutable 1.0.9 release, then update the Renaissance catalogue separately. **Do not replace a published ZIP or its checksum.**
 
 ## Credits
 

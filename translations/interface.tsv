@@ -276,13 +276,13 @@ Applying original textures…	Вмикаються оригінальні тек
 Applying HD textures…	Вмикаються HD-текстури…
 Using original textures while Improved graphics is off.	Показано оригінальні текстури: покращену графіку вимкнено.
 Install a compatible texture pack to use HD.	Для HD установіть сумісний пакет текстур.
-This display mode does not support HD textures.	Цей режим екрана не підтримує HD-текстури.
+This display mode does not support the HD world.	Цей режим екрана не підтримує HD-світ.
 Using original textures: this scene does not support HD.	Показано оригінальні текстури: ця сцена не підтримує HD.
 Using original textures: not enough memory for HD.	Показано оригінальні текстури: для HD бракує пам’яті.
 Using original textures while the HD scene is prepared.	Показано оригінальні текстури, доки готується HD-сцена.
-Using original textures: HD textures are unavailable.	Показано оригінальні текстури: HD-текстури недоступні.
+Using original textures: the HD world is unavailable.	Показано оригінальні текстури: HD-світ недоступний.
 HD rendering will resume after the display resets.	HD-режим повернеться після перезапуску екрана.
-HD textures are not available yet.	HD-текстури поки недоступні.
+The HD world is not available yet.	HD-світ поки недоступний.
 Graphics: Classic / HD	Графіка: класика / HD
 Turn on Improved graphics in Options to switch world textures.	Щоб змінити текстури світу, увімкніть покращену графіку в налаштуваннях.
 Clearer portraits, item icons and movies replace the originals when they are installed.	Чіткіші портрети, значки предметів і відео замінюють оригінальні, якщо їх установлено.
@@ -295,7 +295,7 @@ Everything is installed  ·  Free %s	Усе встановлено  ·  Віль
 HD artwork	HD-арт
 HD textures	HD-текстури
 HD movies	HD-відео
-HD world textures	HD-текстури світу
+HD world	HD-світ
 Incomplete, %s	Завантажено не все: %s
 Installed, %s	Установлено: %s
 Not available yet	Поки недоступно

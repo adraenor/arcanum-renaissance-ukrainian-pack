@@ -265,3 +265,45 @@ Movies and ending slides.	Відеоролики й фінальні слайд�
 Points spent %d/5 · Rank %d/20 · Modifier %+d	Вкладено очок %d/5 · Ранг %d/20 · Модифікатор %+d
 Next point · Requires %s %d · Gain %+d	Наступне очко · Потрібно %s %d · Приріст %+d
 No immediate gain. Repeat the action to spend the point.	Зараз навичка не покращиться. Повторіть дію, щоб витратити очко.
+Movement keys move you.	Клавіші рухають персонажа.
+Movement keys pan the view.	Клавіші рухають камеру.
+HD	HD
+Original	Оригінал
+HD (saved)	HD (збережено)
+Original (saved)	Оригінал (збережено)
+HD (selected)	HD (вибрано)
+Original (selected)	Оригінал (вибрано)
+Applying original textures…	Вмикаються оригінальні текстури…
+Applying HD textures…	Вмикаються HD-текстури…
+Using original textures while Improved graphics is off.	Показано оригінальні текстури: покращену графіку вимкнено.
+Install a compatible texture pack to use HD.	Для HD установіть сумісний пакет текстур.
+This display mode does not support HD textures.	Цей режим екрана не підтримує HD-текстури.
+Using original textures: this scene does not support HD.	Показано оригінальні текстури: ця сцена не підтримує HD.
+Using original textures: not enough memory for HD.	Показано оригінальні текстури: для HD бракує пам’яті.
+Using original textures while the HD scene is prepared.	Показано оригінальні текстури, доки готується HD-сцена.
+Using original textures: HD textures are unavailable.	Показано оригінальні текстури: HD-текстури недоступні.
+HD rendering will resume after the display resets.	HD-режим повернеться після перезапуску екрана.
+HD textures are not available yet.	HD-текстури поки недоступні.
+Graphics: Classic / HD	Графіка: класика / HD
+Turn on Improved graphics in Options to switch world textures.	Щоб змінити текстури світу, увімкніть покращену графіку в налаштуваннях.
+Clearer portraits, item icons and movies replace the originals when they are installed.	Чіткіші портрети, значки предметів і відео замінюють оригінальні, якщо їх установлено.
+%s to download  ·  Free %s	Бракує файлів: %s  ·  Вільно %s
+%s to download. %s more space is needed.	Бракує файлів: %s. Потрібно ще %s місця.
+Create	Створити
+Delete?	Видалити?
+Download all	Завантажити все
+Everything is installed  ·  Free %s	Усе встановлено  ·  Вільно %s
+HD artwork	HD-арт
+HD files	HD-файли
+HD movies	HD-відео
+HD world textures	HD-текстури світу
+Incomplete, %s	Завантажено не все: %s
+Installed, %s	Установлено: %s
+Not available yet	Поки недоступно
+Off brings back the original look.	Якщо вимкнути, гра виглядає як в оригіналі.
+Portraits, story slides	Портрети, слайди сюжету
+Press again to delete %s.	Натисніть ще раз, щоб видалити %s.
+Ready, %s	Готово: %s
+The original look. HD files are kept.	Початковий вигляд. HD-файли збережено.
+Turn on Improved graphics first.	Спершу ввімкніть покращену графіку.
+You can play during the download.	Під час завантаження можна грати.

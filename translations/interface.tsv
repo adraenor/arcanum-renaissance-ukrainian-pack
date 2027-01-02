@@ -308,3 +308,5 @@ Ready, %s	Готово: %s
 The original look. HD textures are kept.	Початковий вигляд. HD-текстури збережено.
 Turn on Improved graphics first.	Спершу ввімкніть покращену графіку.
 You can play during the download.	Під час завантаження можна грати.
+GitHub is limiting update checks. Try again later, or play now.	GitHub обмежив перевірку оновлень. Спробуйте пізніше або грайте зараз.
+GitHub update check unavailable. Try again later, or play now.	Перевірка оновлень через GitHub недоступна. Спробуйте пізніше або грайте зараз.

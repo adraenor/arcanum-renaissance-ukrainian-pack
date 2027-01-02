@@ -308,3 +308,16 @@ Ready, %s	Готово: %s
 The original look. HD textures are kept.	Початковий вигляд. HD-текстури збережено.
 Turn on Improved graphics first.	Спершу ввімкніть покращену графіку.
 You can play during the download.	Під час завантаження можна грати.
+Tools	Інструменти
+Editor guide	Посібник із редакторів
+Download both	Завантажити обидва
+Launch WorldEd	Запустити WorldEd
+Launch ScrEditor	Запустити ScrEditor
+Create maps and edit the game world.	Створюйте мапи та змінюйте ігровий світ.
+Write scripts and dialogues.	Пишіть скрипти й діалоги.
+Both editors install together.	Обидва редактори встановлюються разом.
+Download available on Windows only.	Завантаження доступне лише у Windows.
+Downloading…	Завантаження…
+Download or verification failed. Try again.	Не вдалося завантажити або перевірити файли. Спробуйте ще раз.
+Could not open this file.	Не вдалося відкрити файл.
+The new editors are not available in this release yet.	Нові редактори поки недоступні в цій версії.
